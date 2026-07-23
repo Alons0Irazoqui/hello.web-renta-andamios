@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   AZ ARQUITECTURA — Renta de Andamios y Herramientas
+   FT RENTAS LIAN — Renta de Andamios y Herramientas
    Interactions: preloader, reveals, typewriter, counters,
    particles, parallax, marquee, mobile menu, WhatsApp form
    ══════════════════════════════════════════════════════════════ */
@@ -181,7 +181,9 @@
     if(!track) return;
     var items = [
       'Andamios', 'Andadores', 'Elevadores', 'Generadores',
-      'Martillos Demoledores', 'Escaleras', 'Puntales', 'Renta por Obra'
+      'Martillos Demoledores', 'Escaleras', 'Puntales',
+      'Trabajos de Construcción', 'Zanjadoras', 'Ratones',
+      'Vibradores para Concreto', 'Revolvedoras', 'Bailarinas', 'Renta por Obra'
     ];
     var html = items.map(function(t){ return '<span><i class="fa-solid fa-circle"></i>' + t + '</span>'; }).join('');
     track.innerHTML = html + html;

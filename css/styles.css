@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   AZ ARQUITECTURA — Renta de Andamios y Herramientas
+   FT RENTAS LIAN — Renta de Andamios y Herramientas
    Design system — premium / enterprise / minimalista
    ══════════════════════════════════════════════════════════════ */
 
@@ -660,7 +660,7 @@ body.loaded .scroll-cue{ animation: dropIn 1s var(--ease) 1.6s forwards; }
 @media (max-width: 560px){ .features-grid{ grid-template-columns:1fr; } }
 
 /* ══════════════════════════════════════════════════════
-   CATÁLOGO — ambientes-grid (7 productos)
+   CATÁLOGO — ambientes-grid (13 productos)
 ══════════════════════════════════════════════════════ */
 .ambientes-top{ display:flex; justify-content:space-between; align-items:flex-end; gap:30px; margin-bottom: 52px; flex-wrap:wrap; }
 .ambiente-pill{
